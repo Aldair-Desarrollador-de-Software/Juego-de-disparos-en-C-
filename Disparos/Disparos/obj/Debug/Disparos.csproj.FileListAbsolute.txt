@@ -1,0 +1,5 @@
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\Disparos\Disparos\bin\Debug\Disparos.exe
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\Disparos\Disparos\bin\Debug\Disparos.pdb
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\Disparos\Disparos\obj\Debug\Disparos.exe
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\Disparos\Disparos\obj\Debug\Disparos.pdb
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\Disparos\Disparos\obj\Debug\Disparos.csprojResolveAssemblyReference.cache
